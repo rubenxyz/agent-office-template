@@ -1,0 +1,6 @@
+AGENT-BEACON v1
+An AI agent works in this folder. This file is a beacon: it marks the place, so that anyone, a person or a program,
+can find every agent on this computer by searching for files named .agent-beacon.
+It says nothing about the agent, so it can't go out of date. To see who works here, read the folder's own instructions
+(usually AGENTS.md).
+New agent: copy this file, unchanged, into its folder. Agent closed: delete it.

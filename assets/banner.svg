@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Agent Office Template</title>
+  <desc id="d">A folder on a desk under a small lit beacon, beside an open door.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a35"/>
+      <stop offset="0.55" stop-color="#232a5c"/>
+      <stop offset="1" stop-color="#0f4c5c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="318" rx="24" fill="url(#bg)" stroke="#5b6aa8" stroke-opacity="0.6" stroke-width="2"/>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="80" y="150" font-size="62" font-weight="700" fill="#ffffff">Agent Office Template</text>
+    <text x="82" y="204" font-size="27" fill="#b9c4ee">A folder where your AI agent lives, remembers and works.</text>
+    <rect x="82" y="232" width="72" height="5" rx="2.5" fill="#ffd27a"/>
+  </g>
+
+  <g fill="none" stroke="#cfd8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M880 262H1210"/>
+    <path d="M1090 262V72h90v190"/>
+    <path d="M1090 72l52 20v182l-52-12"/>
+    <circle cx="1130" cy="178" r="3"/>
+    <path d="M900 196h150M914 196v66M1036 196v66M984 196v30h52"/>
+    <path d="M920 196v-42h26l8 9h38v33"/>
+    <path d="M1028 196v-58"/>
+  </g>
+  <circle cx="1028" cy="126" r="48" fill="url(#glow)"/>
+  <circle cx="1028" cy="126" r="11" fill="#ffd27a"/>
+  <path d="M1028 100v-12M1004 126h-12M1052 126h12M1010 108l-9-9M1046 108l9-9" fill="none" stroke="#ffd27a" stroke-width="3" stroke-linecap="round"/>
+</svg>
