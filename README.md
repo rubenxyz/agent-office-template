@@ -87,7 +87,7 @@ cd my-agent
 ├── CONTRIBUTING.md        # how to help
 ├── CODE_OF_CONDUCT.md     # how we treat each other
 ├── LICENSE                # MIT
-└── .gitignore             # keeps local junk out
+└── .gitignore             # keeps junk and secrets out
 ```
 
 Notes in `inbox/` are named `YYMMDD-HHMM-to-<agent>-from-<sender>.md`.
