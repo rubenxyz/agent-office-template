@@ -86,7 +86,8 @@ Lines the agent does not cross without the owner's word.
 
 The ways a session starts.
 
-- `./start-agent.sh` in a terminal. <!-- TODO: add your short command or other routes. -->
+- `{{SHORT_COMMAND}}` in any terminal: a shell alias for `start-agent.sh`, set up in step 6 of `START-HERE.md`. An office without one is not finished.
+- `./start-agent.sh` in this folder. <!-- TODO: add other routes. -->
 - A task card in `tasks/`.
 - A note in `inbox/`.
 

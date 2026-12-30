@@ -4,7 +4,8 @@
 # To customise:
 #   - Another AGENTS.md tool: replace `claude` on the last line.
 #   - Extra options: add them before "$@".
-#   - A short command: add a shell alias that points to this file.
+#   - The short command: a shell alias that points to this file. It is part of
+#     the setup, not an extra: see step 6 in START-HERE.md.
 set -euo pipefail
 
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"

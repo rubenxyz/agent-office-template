@@ -50,6 +50,8 @@ cd my-agent
 ./start-agent.sh
 ```
 
+**3. Give it a short command.** Add a shell alias, the agent's first name, that points to `start-agent.sh`. From then on you type the name in any terminal.
+
 [START-HERE.md](START-HERE.md) walks through each step.
 
 > [!TIP]
@@ -147,6 +149,7 @@ find ~ -name .agent-beacon
 - [ ] List what it may read and write, and what is off-limits
 - [ ] Add your standing rules to `context/status.md`
 - [ ] Adjust `start-agent.sh`
+- [ ] Give the agent a short command: a shell alias, its first name, tested in a new terminal
 
 ## Contributing
 
