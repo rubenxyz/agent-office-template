@@ -50,7 +50,13 @@ cd my-agent
 ./start-agent.sh
 ```
 
-**3. Give it a short command.** Add a shell alias, the agent's first name, that points to `start-agent.sh`. From then on you type the name in any terminal.
+**3. Give it a short command,** the agent's first name:
+
+```bash
+./make-command.sh <name>
+```
+
+From then on you type the name in any terminal, the ones already open included.
 
 [START-HERE.md](START-HERE.md) walks through each step.
 
@@ -71,6 +77,7 @@ cd my-agent
 ├── queue.md               # now, waiting, done, and the task table
 ├── notes.md               # the agent's working notes
 ├── start-agent.sh         # launcher
+├── make-command.sh        # makes the short command
 ├── .agent-beacon          # marks this folder as an agent's home
 ├── context/
 │   ├── status.md          # read at the start of every session
@@ -149,7 +156,7 @@ find ~ -name .agent-beacon
 - [ ] List what it may read and write, and what is off-limits
 - [ ] Add your standing rules to `context/status.md`
 - [ ] Adjust `start-agent.sh`
-- [ ] Give the agent a short command: a shell alias, its first name, tested in a new terminal
+- [ ] Give the agent a short command with `./make-command.sh <name>`
 
 ## Contributing
 

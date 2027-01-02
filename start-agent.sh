@@ -4,7 +4,7 @@
 # To customise:
 #   - Another AGENTS.md tool: replace `claude` on the last line.
 #   - Extra options: add them before "$@".
-#   - The short command: a shell alias that points to this file. It is part of
+#   - The short command: made by `./make-command.sh <name>`. It is part of
 #     the setup, not an extra: see step 6 in START-HERE.md.
 set -euo pipefail
 

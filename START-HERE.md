@@ -4,21 +4,16 @@ Seven steps turn a copy of this template into a working office. If an agent is s
 
 1. **Name it.** Rename the folder after your agent's job.
 2. **Write the commission.** In `AGENTS.md`, paste your own words about why this office exists. Keep them as you said them.
-3. **Fill the charter.** Replace every `{{PLACEHOLDER}}` and `<!-- TODO -->` in `AGENTS.md`. Take care over "Where you stop".
+3. **Fill the charter.** Replace every `{{PLACEHOLDER}}` and `<!-- TODO -->` in `AGENTS.md`, except `{{SHORT_COMMAND}}`: step 6 fills that one. Take care over "Where you stop".
 4. **Set your standing rules.** Add them to `context/status.md` in your own words.
 5. **Set the launcher.** Open `start-agent.sh`, adjust it if needed, and run it.
 6. **Give it a short command.** The owner should be able to type the agent's first name in any terminal. This step is not optional: without it, typing the name does nothing.
-   - Check that the name is free: `type <name>` should say "not found".
-   - Add one line to the shell's startup file (`~/.bashrc`, `~/.zshrc`, or the file it loads aliases from; use the one that already holds the other agents' commands, if there is one):
-
-     ```bash
-     alias <name>='"/full/path/to/this/office/start-agent.sh"'
-     ```
-
-   - Test it in a new shell: `bash -ic 'type <name>'` (or `zsh -ic`).
-   - Write the command in `AGENTS.md`, under "How you are reached".
-   - Tell the owner the command, and that it works in a new terminal.
-7. **Keep the beacon.** Leave `.agent-beacon` as it is. Delete it only when you close the agent.
+   - Run `./make-command.sh <name>`. It checks that the name is free, makes the command in `~/.local/bin` and tests it.
+   - The command works at once, in new terminals and in those already open.
+   - If it says the folder is not on your PATH, add the line it prints to the shell's startup file, open a new terminal and run it again.
+   - Check that `AGENTS.md` now names the command under "How you are reached" (the script fills it in).
+   - Tell the owner the command.
+7. **Keep the beacon.** Leave `.agent-beacon` as it is. Delete it only when you close the agent, and then also run `./make-command.sh --remove <name>`.
 
 To find anything you still need to fill in:
 
